@@ -4,15 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cagnoli Maderas | Maderera en Mar del Plata</title>
-<meta name="description" content="Maderera en Mar del Plata. Fenólicos, OSB, tableros, maderas y machimbre. Armá tu pedido y te pasamos el presupuesto en menos de 24 horas.">
+<meta name="description" content="Maderera en Mar del Plata. Fenólicos, OSB, tableros finger, tirantería, machimbre, pisos y más. Armá tu pedido y te pasamos el presupuesto en menos de 24 horas.">
+<link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#16110c);--ink:light-dark(#1d1610,#f2ebe3);--mute:light-dark(#5e5248,#bfb2a5);
---soft:light-dark(#f3f1ee,#221a13);--line:light-dark(#e2ddd6,#3a2e24);
---wood:#2c1c10;--wood2:#43301f;--pine:#e6a93c;--pine2:light-dark(#b4741a,#f0bc5e);--onwood:#f6eee4}
+--bg:light-dark(#ffffff,#0f1813);--ink:light-dark(#1f1b15,#eef0e8);--mute:light-dark(#5b5448,#b3b9ad);
+--soft:light-dark(#f8f3e7,#172219);--line:light-dark(#e6dcc6,#2c3d31);
+--wood:#17573a;--wood2:#1f6c48;--pine:#d6aa52;--pine2:light-dark(#76692f,#d8bb6c);--onwood:#f8f3e7;
+--cream:#f8f3e7;--ocre:#8d8350;--trunk:#5d442a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -22,28 +24,28 @@ h2{font-size:clamp(28px,4vw,40px);font-weight:800}
 h3{font-size:19px;font-weight:700}
 p{margin:0 0 1em}
 a{color:var(--pine2)}
-html{scroll-padding-top:72px}
+html{scroll-padding-top:110px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-.test{background:var(--pine);color:#2c1c10;font-size:14px;text-align:center;padding:7px 16px}
-header{background:var(--wood);color:var(--onwood);position:sticky;top:0;z-index:5}
-header .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
-.logo{font-family:Archivo,sans-serif;font-weight:800;font-size:21px;color:var(--onwood);text-decoration:none;display:flex;align-items:center;gap:10px}
-.logo svg{flex:none}
+.test{background:var(--pine);color:#1f1a12;font-size:14px;text-align:center;padding:7px 16px}
+header.top{background:var(--cream);color:var(--wood);position:sticky;top:0;z-index:5;border-bottom:4px solid var(--wood)}
+header.top .wrap{display:flex;align-items:center;gap:20px;min-height:92px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;padding:6px 0}
+.logo img{height:84px;width:auto;display:block}
 nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
-nav a{color:var(--onwood);text-decoration:none;padding:10px 12px;border-radius:8px;white-space:nowrap;font-size:15px}
-nav a.on{background:var(--wood2)}
-nav a.cta{background:var(--pine);color:#2c1c10;font-weight:600}
+nav a{color:var(--wood);text-decoration:none;padding:10px 12px;border-radius:8px;white-space:nowrap;font-size:15px;font-weight:500}
+nav a.on{background:#e9dfc6}
+nav a.cta{background:var(--wood);color:var(--cream);font-weight:600}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:10px;border:0;font:600 16px Inter,sans-serif;cursor:pointer;text-decoration:none}
-.btn.p{background:var(--pine);color:#2c1c10}
+.btn.p{background:var(--pine);color:#1f1a12}
 .btn.g{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
-.btn.s{min-height:44px;padding:0 14px;font-size:15px}
-.btn:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--pine);outline-offset:2px}
+.btn:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--pine);outline-offset:2px}
 .view{display:none}.view.on{display:block}
-.hero{background:var(--wood);color:var(--onwood)}
+.hero{background:var(--wood);color:var(--onwood);border-bottom:6px solid var(--pine)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;padding-top:44px;padding-bottom:48px}
-.hero p{font-size:18px;color:#e4d6c6;max-width:34em}
+.hero p{font-size:18px;color:#dde7dc;max-width:34em}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .hero svg{width:100%;height:auto;display:block}
+.kicker{font:700 13px Archivo,sans-serif;letter-spacing:.22em;color:var(--pine);text-transform:uppercase;margin-bottom:10px}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
 .band{padding:56px 0}
 .band.s{background:var(--soft)}
@@ -53,34 +55,42 @@ nav a.cta{background:var(--pine);color:#2c1c10;font-weight:600}
 .steps>div{border-top:4px solid var(--pine);padding-top:14px}
 .steps b{font-family:Archivo,sans-serif;font-size:42px;color:var(--pine2);display:block;line-height:1}
 @media(max-width:700px){.steps{grid-template-columns:1fr}}
-.fams{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:24px}
-.fam{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px;text-align:left;color:inherit;font:inherit;cursor:pointer}
-.fam:hover{border-color:var(--pine)}
+.fams{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:24px}
+.fam{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.fam:hover{border-color:var(--wood2)}
 .fam svg{width:56px;height:40px}
 .fam small{color:var(--mute)}
 .pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:20px}
-.pillars p{color:#e4d6c6}
+.pillars p{color:#dde7dc}
 @media(max-width:800px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .note{font-size:13px;color:var(--mute)}
-.band.w .note{color:#cdbba8}
-.sample{background:light-dark(#fff6e3,#33260f);border-left:4px solid var(--pine);padding:12px 14px;border-radius:0 10px 10px 0;margin:12px 0}
-.sample b{display:block;font-size:13px;color:var(--pine2)}
+.band.w .note{color:#c3ccbf}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
 @media(max-width:800px){.two{grid-template-columns:1fr}}
 /* catálogo */
 .cat{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;margin-top:20px}
 @media(max-width:800px){.cat{grid-template-columns:1fr}}
-.tree{display:flex;flex-direction:column;gap:4px}
-.tree button{min-height:44px;text-align:left;background:transparent;border:0;border-radius:8px;padding:0 12px;font:500 16px Inter,sans-serif;color:inherit;cursor:pointer}
+.tree{display:flex;flex-direction:column;gap:2px;align-self:start;position:sticky;top:112px}
+.tree button{min-height:42px;text-align:left;background:transparent;border:0;border-radius:8px;padding:0 12px;font:500 15px Inter,sans-serif;color:inherit;cursor:pointer}
 .tree button.on{background:var(--wood);color:var(--onwood)}
-@media(max-width:800px){.tree{flex-direction:row;overflow-x:auto}.tree button{white-space:nowrap;flex:none}}
+@media(max-width:800px){.tree{flex-direction:row;overflow-x:auto;position:static}.tree button{white-space:nowrap;flex:none}}
 .search{width:100%;min-height:46px;font-size:16px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;margin-bottom:14px}
+.cdesc{color:var(--mute);margin-bottom:14px}
+.unitbadge{display:inline-block;font-size:13px;font-weight:600;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:2px 10px;color:var(--pine2);margin-bottom:14px}
+.sub{font:700 13px Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--pine2);margin:20px 0 8px}
 .prod{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
-.prod header{all:unset;display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.prod .hd{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
 .prod .u{font-size:14px;color:var(--mute)}
+.tag{font-size:12px;font-weight:600;background:var(--pine);color:#1f1a12;border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:middle}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .chip{min-height:40px;border:1px solid var(--line);background:var(--soft);border-radius:20px;padding:0 14px;font:500 15px Inter,sans-serif;color:inherit;cursor:pointer}
-.chip:hover{border-color:var(--pine)}
+.chip:hover{border-color:var(--wood2)}
+details.eq{margin-top:28px;border:1px solid var(--line);border-radius:14px;padding:0 18px}
+details.eq summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font:700 18px Archivo,sans-serif}
+.eqg{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;padding-bottom:18px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+th{font-weight:600;color:var(--mute)}
 /* pedido */
 .order{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;margin-top:18px}
 @media(max-width:900px){.order{grid-template-columns:1fr}}
@@ -106,16 +116,17 @@ textarea{min-height:84px;resize:vertical}
 .time{display:flex;flex-direction:column;gap:0;margin-top:18px}
 .time div{display:grid;grid-template-columns:90px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
 .time b{font-family:Archivo,sans-serif;font-size:22px;color:var(--pine2)}
-footer{background:var(--wood);color:#d9c8b5;padding:32px 0;font-size:14px}
-footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
+footer{background:var(--wood);color:#cdd6c9;padding:32px 0;font-size:14px;border-top:6px solid var(--pine)}
+footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer img{height:72px;width:auto;display:block}
 @media(prefers-reduced-motion:no-preference){.view.on{animation:in .25s ease}@keyframes in{from{opacity:0}to{opacity:1}}}
 </style>
 </head>
 <body>
 <div class="test" id="test" hidden>Vista previa: todavía no está publicada.</div>
-<header>
+<header class="top">
  <div class="wrap">
-  <a class="logo" href="#inicio"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#e6a93c"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#2c1c10" stroke-width="1.6"/><circle cx="15" cy="15" r="5" fill="none" stroke="#2c1c10" stroke-width="1.6"/><circle cx="15" cy="15" r="1.6" fill="#2c1c10"/></svg>Cagnoli Maderas</a>
+  <a class="logo" href="#inicio"><img src="img/logo.png" alt="Cagnoli Maderas, inicio" width="300" height="293"></a>
   <nav id="nav">
    <a href="#inicio">Inicio</a>
    <a href="#como-trabajamos">Cómo trabajamos</a>
@@ -133,19 +144,20 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
  <div class="hero">
   <div class="wrap">
    <div>
-    <h1>Tu aliado en la madera</h1>
-    <p>Fenólicos, OSB, tableros, maderas y machimbre en Mar del Plata. Elegí lo que necesitás, mandanos el pedido y te pasamos el presupuesto en menos de 24 horas.</p>
+    <div class="kicker">Tu aliado en la madera</div>
+    <h1>Madera para tu obra y tu taller</h1>
+    <p>Fenólicos, OSB, tableros finger, tirantería, machimbre, pisos y mucho más en Mar del Plata. Elegí lo que necesitás, mandanos el pedido y te pasamos el presupuesto en menos de 24 horas.</p>
     <div class="row"><a class="btn p" href="#presupuesto">Pedir presupuesto</a><a class="btn g" href="#productos">Ver productos</a></div>
    </div>
    <svg viewBox="0 0 560 380" role="img" aria-label="Pila de placas y tablas de madera">
-    <rect x="0" y="330" width="560" height="50" fill="#43301f"/>
+    <rect x="0" y="330" width="560" height="50" fill="#0e4029"/>
     <g id="placas"></g>
     <g id="tablas"></g>
-    <g font-family="Inter,sans-serif" font-size="15" fill="#f6eee4">
+    <g font-family="Inter,sans-serif" font-size="15" fill="#f8f3e7">
      <text x="40" y="110">Placas</text>
-     <text x="40" y="128" font-size="12" fill="#cdbba8">fenólicos, OSB, tableros</text>
+     <text x="40" y="128" font-size="12" fill="#c3ccbf">fenólicos, OSB, tableros</text>
      <text x="330" y="120">Tablas y tirantes</text>
-     <text x="330" y="138" font-size="12" fill="#cdbba8">por pie, machimbre</text>
+     <text x="330" y="138" font-size="12" fill="#c3ccbf">por pie, machimbre</text>
     </g>
    </svg>
   </div>
@@ -154,7 +166,7 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
   <div class="wrap">
    <h2>Pedir un presupuesto lleva tres pasos</h2>
    <div class="steps">
-    <div><b>1</b><h3>Elegís los productos</h3><p>Desde el catálogo o en el formulario: familia, producto, medida, largo y cantidad.</p></div>
+    <div><b>1</b><h3>Elegís los productos</h3><p>Desde el catálogo o en el formulario: categoría, producto, medida y cantidad.</p></div>
     <div><b>2</b><h3>Nos mandás el pedido</h3><p>Con tu nombre, tu teléfono y a qué te dedicás. No hace falta crear una cuenta.</p></div>
     <div><b>3</b><h3>Te respondemos en menos de 24 horas</h3><p>Con el presupuesto armado y lo que haga falta aclarar.</p></div>
    </div>
@@ -163,7 +175,7 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
  <div class="band s">
   <div class="wrap">
    <h2>Productos</h2>
-   <p class="lead">Arrancamos con las familias que más se piden. El resto se va sumando.</p>
+   <p class="lead">Todo lo que trabajamos, ordenado por categoría.</p>
    <div class="fams" id="fams"></div>
   </div>
  </div>
@@ -187,7 +199,7 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
    <h1>Cómo trabajamos</h1>
    <p class="lead">Atendemos a carpinteros, constructores, empresas, profesionales y particulares. Todos piden igual: con un pedido claro, para que el presupuesto salga rápido y sin errores.</p>
    <div class="time">
-    <div><b>Paso 1</b><p><strong>Armás el pedido.</strong> Elegís cada producto con su medida y largo, y ponés la cantidad. Si no sabés qué te conviene, dejalo en el comentario y te asesoramos.</p></div>
+    <div><b>Paso 1</b><p><strong>Armás el pedido.</strong> Elegís cada producto con su medida y ponés la cantidad. Si no sabés qué te conviene, dejalo en el comentario y te asesoramos.</p></div>
     <div><b>Paso 2</b><p><strong>Lo recibimos y lo cargamos.</strong> Como llega ordenado, lo pasamos directo a nuestro sistema.</p></div>
     <div><b>Paso 3</b><p><strong>Te mandamos el presupuesto</strong> en menos de 24 horas.</p></div>
     <div><b>Paso 4</b><p><strong>Confirmás y coordinamos</strong> el retiro o la entrega.</p></div>
@@ -201,7 +213,7 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
     <p>Entregamos en Mar del Plata. El día y el costo de envío te los confirmamos con el presupuesto.</p>
     <h2 style="margin-top:28px">Retiro en el local</h2>
     <p>Av. Juan B. Justo 4939, Mar del Plata.</p>
-    <p>Lunes a viernes de 8 a 16 y sábados de 8 a 12. Feriados, cerrado.</p>
+    <p><strong>Horario:</strong> lunes a viernes de 8 a 16 y sábados de 8 a 12. Feriados, cerrado.</p>
    </div>
    <div>
     <h2>Cómo te respondemos</h2>
@@ -218,13 +230,14 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
  <div class="band">
   <div class="wrap">
    <h1>Productos</h1>
-   <p class="lead">Elegí una familia y tocá la medida que necesitás para sumarla al pedido.</p>
+   <p class="lead">Elegí una categoría y tocá la medida que necesitás para sumarla al pedido.</p>
    <div class="cat">
     <div class="tree" id="tree"></div>
     <div>
-     <input class="search" id="q" type="search" placeholder="Buscar: fenólico 18, OSB, machimbre…" aria-label="Buscar productos">
+     <input class="search" id="q" type="search" placeholder="Buscar: fenólico 18, tirante 2x6, machimbre…" aria-label="Buscar productos">
      <div id="prods"></div>
-     <p class="note">Catálogo armado con la lista de octubre. Las medidas y los largos de maderas por pie son de ejemplo hasta cargar el árbol de productos del sistema.</p>
+     <details class="eq" id="eq"><summary>Equivalencias de medidas</summary><p class="note" id="eqn"></p><div class="eqg" id="eqg"></div></details>
+     <p class="note" style="margin-top:14px">Catálogo actualizado el 14/12/2026.</p>
     </div>
    </div>
   </div>
@@ -241,17 +254,17 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
    <div class="order">
     <div class="card">
      <h3>Agregar producto</h3>
+     <div class="f"><label for="sFam">Categoría</label><select id="sFam"></select></div>
      <div class="grid2">
-      <div class="f"><label for="sFam">Familia</label><select id="sFam"></select></div>
       <div class="f"><label for="sProd">Producto</label><select id="sProd"></select></div>
-      <div class="f"><label for="sMed">Medida</label><select id="sMed"></select></div>
-      <div class="f" id="wLar"><label for="sLar">Largo</label><select id="sLar"></select></div>
+      <div class="f"><label for="sMed" id="lMed">Medida</label><select id="sMed"></select></div>
      </div>
      <div class="grid2">
       <div class="f"><label for="nQty" id="lQty">Cantidad</label><input id="nQty" type="number" min="1" step="1" inputmode="numeric" placeholder="0"></div>
-      <div class="f" style="align-self:end"><button type="button" class="btn p" id="add" style="width:100%">Agregar al pedido</button></div>
+      <div class="f" id="wU" hidden><label for="sU">Lo pedís en</label><select id="sU"><option value="m²">m²</option><option value="tablas">tablas</option></select></div>
      </div>
      <p class="unit" id="unit"></p>
+     <button type="button" class="btn p" id="add" style="width:100%">Agregar al pedido</button>
      <p class="err" id="addErr"></p>
      <h3 style="margin-top:10px">Tu pedido</h3>
      <ul class="lines" id="lines"></ul>
@@ -291,13 +304,12 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
     <div><b>2012</b><p>La familia se muda a Mar del Plata y abre en Av. Juan B. Justo.</p></div>
     <div><b>Hoy</b><p>Seguimos atendiendo a carpinteros, constructores, profesionales y particulares, ahora también desde la web.</p></div>
    </div>
-   
   </div>
  </div>
  <div class="band w">
   <div class="wrap">
    <h2>Cómo somos</h2>
-   <p style="font-size:18px;max-width:40em;color:#e4d6c6">Serios, sencillos y trabajadores. Conocemos el material y te decimos la verdad sobre lo que te conviene, aunque sea lo más barato.</p>
+   <p style="font-size:18px;max-width:40em;color:#dde7dc">Serios, sencillos y trabajadores. Conocemos el material y te decimos la verdad sobre lo que te conviene, aunque sea lo más barato.</p>
   </div>
  </div>
 </section>
@@ -311,8 +323,7 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
     <p class="contact">Av. Juan B. Justo 4939<br>Mar del Plata</p>
     <p>Teléfono y WhatsApp: <a href="tel:+542236890645">0223 15-689-0645</a></p>
     <p><a href="https://wa.me/5492236890645">Escribinos por WhatsApp</a></p>
-    <p>Lunes a viernes de 8 a 16 y sábados de 8 a 12. Feriados, cerrado.</p>
-    
+    <p><strong>Horario:</strong> lunes a viernes de 8 a 16 y sábados de 8 a 12. Feriados, cerrado.</p>
    </div>
    <div class="card">
     <h3>Dejanos tu consulta</h3>
@@ -333,67 +344,51 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
 
 <footer>
  <div class="wrap">
-  <div><strong style="color:#f6eee4">Cagnoli Maderas</strong><br>Av. Juan B. Justo 4939, Mar del Plata</div>
-  <div>Tu aliado en la madera</div>
+  <img src="img/logo-crema.png" alt="Cagnoli Maderas" width="300" height="293">
+  <div>Av. Juan B. Justo 4939, Mar del Plata<br>Lunes a viernes de 8 a 16 · sábados de 8 a 12 · feriados cerrado</div>
+  <div><strong style="color:#f8f3e7">Tu aliado en la madera</strong></div>
  </div>
 </footer>
 
 <script>
 {
-const PIE=['1" x 4"','1" x 6"','1" x 8"','2" x 3"','2" x 4"','2" x 6"','2" x 8"','2" x 10"','3" x 3"'];
-const LARGOS=['3,05 m','3,66 m','4,27 m','4,88 m','5,49 m'];
-const C=[
- {id:'fen',n:'Fenólicos',d:'Placas para encofrado y muebles',p:[
-  {n:'Fenólico de pino',u:'placa',x:'1,22 x 2,44 m',m:['18 mm Nº2','18 mm Nº3','18 mm industrial','15 mm','12 mm','9 mm']},
-  {n:'Fenólico de eucalipto',u:'placa',x:'1,22 x 2,44 m',m:['18 mm']},
-  {n:'Fenólico con film',u:'placa',x:'1,22 x 2,44 m',m:['18 mm Nº1','18 mm Nº2']},
-  {n:'Fenólico Miraluz',u:'placa',x:'1,22 x 2,44 m',m:['18 mm']}]},
- {id:'osb',n:'OSB',d:'Placas para techos, pisos y tabiques',p:[
-  {n:'OSB',u:'placa',x:'1,22 x 2,44 m',m:['9,5 mm','11 mm','15 mm','18 mm']},
-  {n:'Multiplac',u:'placa',x:'1,22 x 2,44 m',m:['10 mm']},
-  {n:'Tapume',u:'placa',x:'1,22 x 2,20 m',m:['10 mm']}]},
- {id:'tab',n:'Tableros finger',d:'Tableros macizos para muebles',p:[
-  {n:'Finger de pino con nudos',u:'tablero',x:'1,22 x 3 m',m:['18 mm','30 mm','40 mm']},
-  {n:'Finger de pino sin nudos',u:'tablero',x:'1,22 x 3 m',m:['18 mm','30 mm','40 mm']},
-  {n:'Finger de eucalipto',u:'tablero',x:'1,22 x 3 m',m:['18 mm','30 mm','40 mm']},
-  {n:'Finger de laurel',u:'tablero',x:'1,22 x 3 m',m:['18 mm']}]},
- {id:'mad',n:'Maderas',d:'Tablas, tirantes, listones y encofrado',p:[
-  {n:'Pino en bruto',u:'pie',m:PIE,l:LARGOS},
-  {n:'Pino cepillado',u:'pie',m:PIE,l:LARGOS},
-  {n:'Pino impregnado',u:'pie',m:PIE,l:LARGOS},
-  {n:'Saligna',u:'pie',m:PIE,l:LARGOS},
-  {n:'Tabla de encofrado',u:'m²',m:['En bruto','Cepillada']},
-  {n:'Listón de pino cepillado',u:'unidad',m:['2" x 2"','1" x 2"'],l:['3 m','3,60 m']},
-  {n:'Bulín',u:'unidad',m:['Estándar']}]},
- {id:'mac',n:'Machimbre',d:'Revestimientos, cielorrasos y pisos',p:[
-  {n:'Machimbre de pino 1/2"',u:'m²',m:['Impregnado','Sin impregnar, 1ra','Sin impregnar, 2da','Comercial']},
-  {n:'Machimbre de pino 1"',u:'m²',m:['Impregnado','Sin impregnar']},
-  {n:'Piso de pino 1"',u:'m²',m:['Estándar']},
-  {n:'Piso de eucalipto 1"',u:'m²',m:['Estándar']},
-  {n:'Machimbre de eucalipto 1/2"',u:'m²',m:['Estándar']},
-  {n:'Tablado de saligna 1/2"',u:'m²',m:['Estándar']}]}
-];
+const DATA={"C": [{"id": "con", "n": "Nuevos productos para la construcción", "u": "u", "d": "", "g": [{"n": "", "p": [{"n": "Puntal Metálico", "m": ["200 a 360"]}, {"n": "Viga H20", "m": ["4,20 m"]}]}]}, {"id": "fen", "n": "Fenólicos", "u": "u", "d": "Placas multilaminadas (pino o eucalipto) pegadas con resina fenólica, que aguantan la humedad. Para encofrados, muebles y revestimientos. Las «con film» traen la cara plastificada, para hormigón visto y más reusos.", "g": [{"n": "Con film", "p": [{"n": "Fenólico con film", "m": ["18 mm Miraluz importado", "18 mm Rivadavia Nº1", "18 mm Rivadavia Nº2", "18 mm Terciplak"], "x": "1,22 × 2,44 m (4 × 8 pies)"}]}, {"n": "Pino", "p": [{"n": "Fenólico de pino", "m": ["6 mm Nº3 1 cara lijada", "9 mm Nº3 1 cara lijada", "9 mm Nº4 Industrial A", "10 mm Nº3 1 cara lijada", "10 mm Nº4 Industrial A", "12 mm Nº3 1 cara lijada", "12 mm Nº4 Industrial A", "15 mm Industrial B Scrap", "15 mm Nº4 Industrial A", "18 mm Industrial B Scrap", "18 mm Nº1 2 caras lijadas", "18 mm Nº2 1 cara lijada sin nudos", "18 mm Nº3 1 cara lijada", "18 mm Nº4 Industrial A"], "x": "1,22 × 2,44 m (4 × 8 pies)"}, {"n": "Terciado de pino", "m": ["3 mm Nº2 1 cara lijada sin nudos"], "x": "1,60 × 2,10 m (5,2 × 6,9 pies)"}]}, {"n": "Eucalipto", "p": [{"n": "Fenólico de eucalipto", "m": ["18 mm Industrial B Scrap", "18 mm Nº2 1 cara lijada sin nudos", "18 mm Nº3 1 cara lijada", "18 mm Nº4 Industrial A"], "x": "1,22 × 2,44 m (4 × 8 pies)"}]}]}, {"id": "osb", "n": "OSB", "u": "u", "d": "Tableros de virutas de madera orientadas y prensadas. Para construcción en seco, entrepisos, techos, cerramientos y tapiales.", "g": [{"n": "", "p": [{"n": "OSB estructural", "m": ["9,5 mm", "11,1 mm", "15 mm", "18 mm"], "x": "1,22 × 2,44 m (4 × 8 pies)"}, {"n": "OSB Multiplac", "m": ["10 mm"], "x": "1,22 × 2,44 m (4 × 8 pies)"}, {"n": "Tapume", "m": ["10 mm"], "x": "1,22 × 2,20 m (4 × 7,2 pies)"}]}]}, {"id": "fin", "n": "Tableros finger", "u": "u", "d": "Tableros de listones de madera maciza unidos por las puntas (finger joint) y encolados. Para muebles, mesadas, estantes y escaleras.", "g": [{"n": "Pino", "p": [{"n": "Tablero finger pino", "m": ["18 mm Con nudos", "18 mm Con nudos BB", "18 mm Sin nudos", "30 mm Con nudos", "30 mm Sin nudos", "40 mm Sin nudos (x270)", "40 mm Con nudos", "40 mm Sin nudos"], "x": "1,22 × 3,00 m (4 × 9,8 pies) y 1,22 × 2,70 m en 40 mm sin nudos x270"}]}, {"n": "Eucalipto", "p": [{"n": "Tablero finger eucalipto", "m": ["18 mm Sin nudos", "30 mm Sin nudos", "40 mm Sin nudos"], "x": "1,22 × 3,00 m (4 × 9,8 pies)"}]}, {"n": "Laurel y rabo", "p": [{"n": "Tablero finger laurel", "m": ["18 mm", "30 mm"], "ped": 1, "x": "1,22 × 3,00 m (4 × 9,8 pies)"}, {"n": "Tablero finger rabo", "m": ["18 mm"], "ped": 1, "x": "1,22 × 3,00 m (4 × 9,8 pies)"}]}]}, {"id": "mol", "n": "Molduras y carpintería", "u": "u", "d": "Piezas cepilladas y molduradas para terminaciones y carpintería: varillas, largueros, cruceros y similares.", "g": [{"n": "Varillas de cama, largueros y cruceros", "p": [{"n": "Varilla de cama de pino", "m": ["1,90 m (paquete de 10)", "2,00 m (paquete de 10)"]}, {"n": "Larguero de cama de pino", "m": ["Larguero 1 1/2\"x4\" × 2,14 m"]}, {"n": "Crucero de cama de pino", "m": ["Crucero 2\"x2\" × 0,90 m"]}]}, {"n": "Molduras", "p": [{"n": "Molduras de pino ensamblado", "m": ["1/2 caña", "Contramarco 1/2\"x2\"", "Contramarco 1/2\"x3\"", "Contravidrio", "Cornisa 1\"x1\"", "Guardasillas", "Listón 1\"x1\"", "Listón 1\"x2\"", "Listón 1\"x3\" finger", "Listón 1/2\"x1\"", "Listón 1/2\"x2\"", "Pasamanos", "Perfil 13x20", "Perfil chanfle 1\"x1\"", "Perfil pecho paloma (p/p) 1\"x1\"", "Rinconera 30x30", "Suplemento / perfil 10x15", "Zócalo 1\"x3\"", "Zócalo 1/2\"x3\"", "Zócalo 1/2\"x4\"", "Zócalo 3/4\"x3\"", "Zócalo 3/4\"x4\"", "Ángulo 04 M", "Ángulo 1/2\"x1\"", "Ángulo L 1\"x1\""]}]}]}, {"id": "pbr", "n": "Pino bruto", "u": "pie", "d": "Pino sin cepillar, como sale del aserradero. Para obra, encofrados y estructuras que no quedan a la vista.", "g": [{"n": "Puntales en bruto", "p": [{"n": "Puntal de pino 3x3 en bruto", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [6.029, 6.767, 7.505, 8.243, 8.612, 8.981, 9.966, 15.01]}]}, {"n": "Tablas en bruto", "p": [{"n": "Tabla de pino 1x4 en bruto", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [2.679, 3.007, 3.336, 3.664, 3.828, 3.992, 4.429, 6.671]}, {"n": "Tabla de pino 1x5 en bruto", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [3.349, 3.759, 4.169, 4.58, 4.785, 4.99, 5.536, 8.339]}, {"n": "Tabla de pino 1x6 en bruto", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [4.019, 4.511, 5.003, 5.495, 5.741, 5.988, 6.644, 10.007]}, {"n": "Tabla de pino 1x8 en bruto", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [5.359, 6.015, 6.671, 7.327, 7.655, 7.983, 8.858, 13.342]}, {"n": "Tabla de pino 1x10 en bruto", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [6.698, 7.519, 8.339, 9.159, 9.569, 9.979, 11.073, 16.678]}]}]}, {"id": "pce", "n": "Pino cepillado", "u": "pie", "d": "Pino cepillado: caras lisas y medidas más parejas. Para estructuras a la vista, carpintería y terminaciones.", "g": [{"n": "Puntales cepillados", "p": [{"n": "Puntal de pino 3x3 cepillado", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [6.029, 6.767, 7.505, 8.243, 8.612, 8.981, 9.966, 15.01]}]}, {"n": "Listones cepillados", "p": [{"n": "Listón de pino 1x2 cepillado", "m": ["3,05 m"], "k": [1.668]}, {"n": "Listón de pino 2x2 cepillado", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [2.679, 3.007, 3.336, 3.664, 3.828, 3.992, 4.429, 6.671]}]}, {"n": "Listones cepillados impregnados", "p": [{"n": "Listón de pino 1x2 cepillado impregnado", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m"], "dm": "1x2", "k": [1.34, 1.504, 1.668, 1.832, 1.914, 1.996, 2.215]}, {"n": "Listón de pino 2x2 cepillado impregnado", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m"], "dm": "2x2", "k": [2.679, 3.007, 3.336, 3.664, 3.828, 3.992, 4.429]}]}, {"n": "Tablas cepilladas", "p": [{"n": "Tabla de pino 1x4 cepillada", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [2.679, 3.007, 3.336, 3.664, 3.828, 3.992, 4.429, 6.671]}, {"n": "Tabla de pino 1x5 cepillada", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [3.349, 3.759, 4.169, 4.58, 4.785, 4.99, 5.536, 8.339]}, {"n": "Tabla de pino 1x6 cepillada", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "6,10 m"], "k": [4.019, 4.511, 5.003, 5.495, 5.741, 5.988, 6.644, 10.007]}]}]}, {"id": "tir", "n": "Tirantería", "u": "pie", "d": "Tirantes y vigas para techos, entrepisos y pérgolas.", "g": [{"n": "Cepillada Impregnada", "p": [{"n": "Tiranteria de pino cepillado impregnado", "m": ["3,05 m", "2x5 × 3,05 m", "2x5 × 3,65 m", "2x5 × 4,05 m", "2x6 × 3,00 m", "2x6 × 3,65 m", "2x6 × 4,05 m", "2x8 × 4,20 m"], "k": [0, 8.339, 9.979, 11.073, 9.843, 11.975, 13.287, 18.373]}]}, {"n": "Cepillada", "p": [{"n": "Tirante de pino 2x4 cepillado", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "4,45 m", "6,10 m"], "k": [5.359, 6.015, 6.671, 7.327, 7.655, 7.983, 8.858, 9.733, 13.342]}, {"n": "Tirante de pino 2x5 cepillado", "m": ["3,05 m"], "k": [8.339]}, {"n": "Tirante de pino 2x6 cepillado", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "4,45 m", "6,10 m"], "k": [8.038, 9.022, 10.007, 10.991, 11.483, 11.975, 13.287, 14.6, 20.013]}]}, {"n": "Impregnada", "p": [{"n": "Tirante de pino 2x4 impregnado", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "4,45 m", "6,10 m"], "k": [5.359, 6.015, 6.671, 7.327, 7.655, 7.983, 8.858, 9.733, 13.342]}, {"n": "Tirante de pino 2x6 impregnado", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "4,45 m", "6,10 m"], "k": [8.038, 9.022, 10.007, 10.991, 11.483, 11.975, 13.287, 14.6, 20.013]}, {"n": "Tirante de pino 2x8 impregnado", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "4,45 m", "6,10 m"], "k": [10.717, 12.03, 13.342, 14.654, 15.311, 15.967, 17.717, 19.466, 26.684]}, {"n": "Tirante de pino 2x10 impregnado", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "4,45 m", "6,10 m"], "k": [13.397, 15.037, 16.678, 18.318, 19.138, 19.958, 22.146, 24.333, 33.355]}]}, {"n": "Bruta", "p": [{"n": "Tirante de pino 2x4 en bruto", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "4,45 m", "6,10 m"], "k": [5.359, 6.015, 6.671, 7.327, 7.655, 7.983, 8.858, 9.733, 13.342]}, {"n": "Tirante de pino 2x6 en bruto", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "4,45 m", "6,10 m"], "k": [8.038, 9.022, 10.007, 10.991, 11.483, 11.975, 13.287, 14.6, 20.013]}, {"n": "Tirante de pino 2x8 en bruto", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "4,45 m", "6,10 m"], "k": [10.717, 12.03, 13.342, 14.654, 15.311, 15.967, 17.717, 19.466, 26.684]}, {"n": "Tirante de pino 2x10 en bruto", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,50 m", "3,65 m", "4,05 m", "4,45 m", "6,10 m"], "k": [13.397, 15.037, 16.678, 18.318, 19.138, 19.958, 22.146, 24.333, 33.355]}]}]}, {"id": "mac", "n": "Machimbre", "u": "m2", "d": "Tablas con encastre macho-hembra para cielorrasos y revestimientos. Se venden por tabla (el precio sale del área que cubren).", "g": [{"n": "Pino", "p": [{"n": "Machimbre pino 1\" 1ra", "m": ["1,85 m", "2,45 m", "2,75 m", "3,35 m", "3,65 m"], "dm": "1x4"}, {"n": "Machimbre pino 1\" 1ra impregnado", "m": ["Consultar medidas"], "nm": 1}, {"n": "Machimbre pino 1\" comercial", "m": ["Consultar medidas"], "nm": 1}, {"n": "Machimbre pino 1/2\" 1ra", "m": ["1,85 m", "2,45 m", "2,75 m", "3,35 m", "3,65 m"], "dm": "1/2x4"}, {"n": "Machimbre pino 1/2\" 1ra impregnado", "m": ["1,85 m", "2,45 m", "2,75 m", "3,35 m", "3,65 m"], "dm": "1/2x4"}, {"n": "Machimbre pino 1/2\" 2da", "m": ["1,85 m", "2,45 m", "2,75 m", "3,35 m", "3,65 m"], "dm": "1/2x4"}, {"n": "Machimbre pino 1/2\" 2da impregnado", "m": ["1,85 m", "2,45 m", "2,75 m", "3,35 m", "3,65 m"], "dm": "1/2x4"}]}, {"n": "Eucalipto", "p": [{"n": "Machimbre eucalipto 1/2\" comercial", "m": ["1,85 m", "2,45 m", "2,75 m", "3,35 m", "3,65 m"], "dm": "1/2x4"}]}]}, {"id": "pis", "n": "Piso y deck", "u": "m2", "d": "Tablas para pisos y deck. Se venden por tabla (el precio sale del área que cubren).", "g": [{"n": "Pisos", "p": [{"n": "Piso pino 1x4\" sin bisel", "m": ["0,60 m", "0,70 m", "0,80 m", "0,95 m", "1,10 m", "1,25 m", "2,45 m", "2,75 m", "3,05 m", "3,65 m", "3,95 m"], "dm": "1x4"}, {"n": "Piso eucalipto 1x4\" sin bisel", "m": ["0,60 m", "0,90 m", "1,20 m", "1,50 m", "1,85 m", "2,15 m", "2,45 m", "2,75 m", "3,05 m", "3,65 m", "3,95 m"], "dm": "1x4"}, {"n": "Piso eucalipto 1x3\" sin bisel", "m": ["0,60 m", "0,90 m", "1,25 m", "1,50 m", "1,85 m", "2,15 m", "2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,65 m"], "dm": "1x3"}]}, {"n": "Deck", "p": [{"n": "Deck eucalipto 1x4\" standard", "m": ["0,60 m", "0,95 m", "1,25 m", "1,55 m", "1,85 m", "2,15 m", "2,45 m", "2,75 m", "3,05 m", "3,65 m", "3,95 m"], "dm": "1x4"}, {"n": "Deck eucalipto 1x3\" 1ra", "m": ["0,60 m", "0,95 m", "1,25 m", "1,55 m", "1,85 m", "2,15 m", "2,45 m", "2,75 m", "3,05 m", "3,65 m", "3,95 m"], "dm": "1x3"}]}]}, {"id": "sal", "n": "Saligna", "u": "pie", "d": "Eucalipto saligna: más duro y pesado que el pino. Para estructuras y exterior.", "g": [{"n": "Bulín", "p": [{"n": "Bulín 1/2x1½ saligna", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,65 m", "4,05 m"], "k": [0.502, 0.564, 0.625, 0.687, 0.748, 0.83]}]}, {"n": "Listón", "p": [{"n": "Listón 1x2 saligna", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,65 m", "4,05 m"], "k": [1.34, 1.504, 1.668, 1.832, 1.996, 2.215]}]}, {"n": "Clavadera", "p": [{"n": "Clavadera 2x2 saligna", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,65 m", "4,05 m"], "k": [2.679, 3.007, 3.336, 3.664, 3.992, 4.429]}]}, {"n": "Tablado", "p": [{"n": "Tablado saligna 1/2x6\"", "m": ["2,45 m", "2,75 m", "3,05 m", "3,35 m", "3,65 m", "4,05 m"], "dm": "1/2x6", "k": [2.01, 2.256, 2.502, 2.748, 2.994, 3.322]}, {"n": "Tablado 1/2\"x5\"", "m": ["3,00 m", "3,05 m", "3,35 m", "3,65 m"], "dm": "1/2x5", "k": [2.051, 2.085, 2.29, 2.495]}]}]}, {"id": "ais", "n": "Aislantes", "u": "u", "d": "Aislantes para construcción que acompañan los trabajos en madera.", "g": [{"n": "", "p": [{"n": "Aislante patagónico (tipo wichi)", "m": ["30 m²"]}, {"n": "Espumax aluminizado", "m": ["5 mm", "10 mm"]}, {"n": "Ruberoid pesado", "m": ["10 m²", "20 m²", "40 m²"]}]}]}, {"id": "col", "n": "Colas y adhesivos", "u": "u", "d": "Colas y adhesivos para madera.", "g": [{"n": "", "p": [{"n": "Fana 90 adhesivo de contacto", "m": ["40 g", "100 g", "200 g", "400 g", "750 g", "2,8 kg", "7 kg", "14 kg"]}, {"n": "Fana 96 adhesivo de contacto", "m": ["750 g", "2,8 kg"]}, {"n": "Fanacola vinílica 1011", "m": ["125 g", "500 g", "1 kg", "4 kg", "20 kg", "24 kg", "200 kg"]}, {"n": "Masilla para madera", "m": ["150 g"]}]}]}], "EQ": [{"t": "Largos", "h": ["m", "cm", "pies", "pulgadas"], "r": [["0,60", "60", "1,97", "24"], ["0,90", "90", "2,95", "35"], ["0,95", "95", "3,12", "37"], ["1,25", "125", "4,1", "49"], ["1,55", "155", "5,09", "61"], ["1,85", "185", "6,07", "73"], ["1,90", "190", "6,23", "75"], ["2,00", "200", "6,56", "79"], ["2,14", "214", "7,02", "84"], ["2,15", "215", "7,05", "85"], ["2,45", "245", "8,04", "96"], ["2,75", "275", "9,02", "108"], ["3,00", "300", "9,84", "118"], ["3,05", "305", "10,01", "120"], ["3,35", "335", "10,99", "132"], ["3,50", "350", "11,48", "138"], ["3,65", "365", "11,98", "144"], ["3,95", "395", "12,96", "156"], ["4,05", "405", "13,29", "159"], ["4,20", "420", "13,78", "165"], ["4,45", "445", "14,6", "175"], ["4,80", "480", "15,75", "189"], ["6,10", "610", "20,01", "240"]]}, {"t": "Anchos de la madera", "h": ["pulgadas", "mm", "cm"], "r": [["1 1/2\"", "38,1", "3,81"], ["2\"", "50,8", "5,08"], ["3\"", "76,2", "7,62"], ["4\"", "101,6", "10,16"], ["5\"", "127", "12,7"], ["6\"", "152,4", "15,24"], ["8\"", "203,2", "20,32"], ["10\"", "254", "25,4"]]}, {"t": "Espesores de la madera", "h": ["pulgadas", "mm", "cm"], "r": [["1/2\"", "12,7", "1,27"], ["1\"", "25,4", "2,54"], ["1 1/2\"", "38,1", "3,81"], ["2\"", "50,8", "5,08"], ["3\"", "76,2", "7,62"]]}, {"t": "Espesores de tableros y placas", "h": ["mm", "cm", "pulgadas"], "r": [["3", "0,3", "0,12\""], ["6", "0,6", "0,24\""], ["9", "0,9", "0,35\""], ["9,5", "0,95", "0,37\""], ["10", "1", "0,39\""], ["11,1", "1,11", "0,44\""], ["12", "1,2", "0,47\""], ["15", "1,5", "0,59\""], ["18", "1,8", "0,71\""], ["30", "3", "1,18\""], ["40", "4", "1,57\""]]}], "EQN": "Anchos y espesores de madera en pulgadas nominales: la equivalencia es la cuenta, no lo que mide la pieza cepillada. 1 pie = 30,48 cm · 1 pulgada = 2,54 cm."};
+const C=DATA.C;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const UL={u:'por unidad',pie:'por pie',m2:'por m²'};
+const plates='<rect x="4" y="22" width="48" height="5" rx="1" fill="#c98a3a"/><rect x="8" y="16" width="44" height="5" rx="1" fill="#a86c2a"/><rect x="2" y="28" width="50" height="5" rx="1" fill="#e6a93c"/>';
+const ends='<g fill="#e6a93c" stroke="#8a5a20"><rect x="5" y="20" width="14" height="14" rx="2"/><rect x="21" y="20" width="14" height="14" rx="2"/><rect x="37" y="20" width="14" height="14" rx="2"/><rect x="13" y="5" width="14" height="14" rx="2"/><rect x="29" y="5" width="14" height="14" rx="2"/></g>';
+const boards='<g fill="#d99a3c" stroke="#8a5a20"><path d="M4 8h44v7H4z"/><path d="M8 17h44v7H8z"/><path d="M4 26h44v7H4z"/></g>';
 const ICON={
- fen:'<rect x="4" y="22" width="48" height="5" rx="1" fill="#c98a3a"/><rect x="8" y="16" width="44" height="5" rx="1" fill="#a86c2a"/><rect x="2" y="28" width="50" height="5" rx="1" fill="#e6a93c"/>',
+ con:'<g fill="#7d8a84"><rect x="10" y="4" width="5" height="32"/><rect x="6" y="34" width="13" height="3"/></g><g fill="#e6a93c" stroke="#8a5a20"><rect x="22" y="14" width="30" height="6"/><rect x="22" y="28" width="30" height="6"/><rect x="34" y="20" width="6" height="8"/></g>',
+ fen:plates,
  osb:'<rect x="4" y="8" width="48" height="26" rx="2" fill="#d9a85a"/><g fill="#a8722e"><rect x="10" y="13" width="9" height="3"/><rect x="26" y="19" width="12" height="3"/><rect x="14" y="25" width="7" height="3"/><rect x="38" y="12" width="7" height="3"/></g>',
- tab:'<rect x="4" y="8" width="48" height="26" rx="2" fill="#e6a93c"/><g stroke="#b4741a" stroke-width="1.5"><path d="M4 16h48M4 25h48"/><path d="M20 8v8M36 16v9M14 25v9M42 25v9"/></g>',
- mad:'<g fill="#e6a93c" stroke="#8a5a20"><circle cx="14" cy="28" r="9"/><circle cx="34" cy="28" r="9"/><circle cx="24" cy="12" r="9"/></g><g fill="none" stroke="#8a5a20"><circle cx="14" cy="28" r="4"/><circle cx="34" cy="28" r="4"/><circle cx="24" cy="12" r="4"/></g>',
- mac:'<g fill="#d99a3c" stroke="#8a5a20"><path d="M4 8h44v7H4z"/><path d="M8 17h44v7H8z"/><path d="M4 26h44v7H4z"/></g>'};
-const ico=id=>`<svg viewBox="0 0 56 40" aria-hidden="true">${ICON[id]}</svg>`;
+ fin:'<rect x="4" y="8" width="48" height="26" rx="2" fill="#e6a93c"/><g stroke="#b4741a" stroke-width="1.5"><path d="M4 16h48M4 25h48"/><path d="M20 8v8M36 16v9M14 25v9M42 25v9"/></g>',
+ mol:'<path d="M4 30h48v6H4z" fill="#e6a93c" stroke="#8a5a20"/><path d="M4 30c4-10 10-14 20-14h28v14z" fill="#d99a3c" stroke="#8a5a20"/>',
+ pbr:'<g fill="#c98a3a" stroke="#6e4818"><rect x="4" y="8" width="48" height="7"/><rect x="4" y="17" width="48" height="7"/><rect x="4" y="26" width="48" height="7"/></g><g stroke="#6e4818" stroke-dasharray="2 3"><path d="M8 11.5h40M8 20.5h40M8 29.5h40"/></g>',
+ pce:boards,
+ tir:ends,
+ mac:'<g fill="#e6a93c" stroke="#8a5a20"><path d="M4 8h44v7H4z"/><path d="M4 17h44v7H4z"/><path d="M4 26h44v7H4z"/></g><g fill="#8a5a20"><rect x="48" y="10" width="4" height="3"/><rect x="48" y="19" width="4" height="3"/><rect x="48" y="28" width="4" height="3"/></g>',
+ pis:'<g fill="#c98a3a" stroke="#6e4818"><path d="M2 34l10-22h20L22 34z"/><path d="M24 34l10-22h20L44 34z"/></g>',
+ sal:'<g fill="#b8662e" stroke="#6e3a18"><rect x="4" y="10" width="48" height="6"/><rect x="4" y="18" width="48" height="6"/><rect x="4" y="26" width="48" height="6"/></g>',
+ ais:'<rect x="10" y="10" width="36" height="22" rx="3" fill="#e9dcc2" stroke="#8d8350"/><circle cx="46" cy="21" r="11" fill="#d6cbb0" stroke="#8d8350"/><circle cx="46" cy="21" r="4" fill="none" stroke="#8d8350"/>',
+ col:'<rect x="16" y="8" width="24" height="28" rx="3" fill="#17573a"/><rect x="16" y="16" width="24" height="10" fill="#d6aa52"/><rect x="22" y="4" width="12" height="5" rx="1" fill="#5d442a"/>'};
+const ico=id=>`<svg viewBox="0 0 56 40" aria-hidden="true">${ICON[id]||plates}</svg>`;
+const ALL=[];C.forEach((c,ci)=>c.g.forEach(g=>g.p.forEach(p=>{p.ci=ci;p.g=g.n;p.i=ALL.length;ALL.push(p)})));
+const fmt=n=>n.toLocaleString('es-AR',{maximumFractionDigits:1});
 
 /* dibujo del inicio */
 let pl='';const tones=['#e6a93c','#c98a3a','#d9a85a','#b07a32','#e8b85e','#a86c2a'];
 for(let i=0;i<9;i++){const y=318-i*20,o=(i%3)*6;pl+=`<rect x="${24+o}" y="${y}" width="220" height="16" rx="2" fill="${tones[i%6]}"/><rect x="${24+o}" y="${y+12}" width="220" height="4" fill="#00000022"/>`}
 $('#placas').innerHTML=pl;
-let tb='';const rows=[[0,5],[1,4],[2,3]];
-for(const [r,n] of rows){for(let k=0;k<n;k++){const cx=300+r*22+k*46,cy=310-r*42;tb+=`<rect x="${cx-20}" y="${cy-20}" width="40" height="40" rx="5" fill="#e6a93c" stroke="#8a5a20" stroke-width="2"/><circle cx="${cx-3}" cy="${cy+2}" r="12" fill="none" stroke="#b4741a" stroke-width="1.5"/><circle cx="${cx-3}" cy="${cy+2}" r="6" fill="none" stroke="#b4741a" stroke-width="1.5"/><circle cx="${cx-3}" cy="${cy+2}" r="1.8" fill="#8a5a20"/>`}}
+let tb='';for(const [r,n] of [[0,5],[1,4],[2,3]]){for(let k=0;k<n;k++){const cx=300+r*22+k*46,cy=310-r*42;tb+=`<rect x="${cx-20}" y="${cy-20}" width="40" height="40" rx="5" fill="#e6a93c" stroke="#8a5a20" stroke-width="2"/><circle cx="${cx-3}" cy="${cy+2}" r="12" fill="none" stroke="#b4741a" stroke-width="1.5"/><circle cx="${cx-3}" cy="${cy+2}" r="6" fill="none" stroke="#b4741a" stroke-width="1.5"/><circle cx="${cx-3}" cy="${cy+2}" r="1.8" fill="#8a5a20"/>`}}
 $('#tablas').innerHTML=tb;
 
-/* familias en el inicio */
-$('#fams').innerHTML=C.map(f=>`<button class="fam" data-f="${f.id}">${ico(f.id)}<h3 style="margin:0">${f.n}</h3><small>${f.d}</small></button>`).join('');
-$('#fams').addEventListener('click',e=>{const b=e.target.closest('.fam');if(b){fam=b.dataset.f;location.hash='productos';drawCat()}});
+/* categorías en el inicio */
+const cnt=c=>c.g.reduce((a,g)=>a+g.p.length,0);
+$('#fams').innerHTML=C.map((c,ci)=>`<button class="fam" data-c="${ci}">${ico(c.id)}<h3 style="margin:0">${esc(c.n)}</h3><small>${cnt(c)} ${cnt(c)===1?'producto':'productos'} · ${UL[c.u]}</small></button>`).join('');
+$('#fams').addEventListener('click',e=>{const b=e.target.closest('.fam');if(b){cat=+b.dataset.c;$('#q').value='';location.hash='productos';drawCat()}});
 
 /* rutas */
 const VIEWS=['inicio','como-trabajamos','productos','presupuesto','nosotros','contacto'];
@@ -404,48 +399,62 @@ function route(){const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'ini
 addEventListener('hashchange',route);
 
 /* catálogo */
-let fam='fen';
+let cat=0;
+const hasDm=p=>p.dm&&!p.n.includes(p.dm);
+const sub=p=>[hasDm(p)?p.dm+'"':'',p.x?'placa '+p.x:''].filter(Boolean).join(' · ');
+const prodHTML=(p,showCat)=>`<div class="prod"><div class="hd"><h3 style="margin:0">${esc(p.n)}${p.ped?'<span class="tag">A pedido</span>':''}</h3><span class="u">${showCat?esc(C[p.ci].n)+' · ':''}${esc(sub(p))}</span></div><div class="chips">${p.m.map((m,mi)=>`<button type="button" class="chip" data-p="${p.i}" data-m="${mi}" aria-label="Agregar ${esc(p.n)} ${esc(m)} al pedido">${esc(m)}</button>`).join('')}</div></div>`;
 function drawCat(){
- $('#tree').innerHTML=C.map(f=>`<button type="button" data-f="${f.id}" class="${f.id===fam?'on':''}">${f.n}</button>`).join('');
+ $('#tree').innerHTML=C.map((c,ci)=>`<button type="button" data-c="${ci}" class="${ci===cat?'on':''}">${esc(c.n)}</button>`).join('');
  const q=$('#q').value.trim().toLowerCase();
- const list=[];
- for(const f of C){if(!q&&f.id!==fam)continue;
-  f.p.forEach((p,pi)=>{const txt=(f.n+' '+p.n+' '+p.m.join(' ')).toLowerCase();if(q&&!q.split(/\s+/).every(w=>txt.includes(w)))return;list.push({f,p,pi})})}
- $('#prods').innerHTML=list.length?list.map(({f,p,pi})=>`<div class="prod"><header><h3 style="margin:0">${esc(p.n)}</h3><span class="u">${q?esc(f.n)+' · ':''}${p.x?esc(p.x)+' · ':''}se pide por ${esc(p.u)}</span></header><div class="chips">${p.m.map((m,mi)=>`<button type="button" class="chip" data-f="${f.id}" data-p="${pi}" data-m="${mi}" aria-label="Agregar ${esc(p.n)} ${esc(m)} al pedido">${esc(m)}</button>`).join('')}</div></div>`).join(''):'<p class="empty">No encontramos ese producto. Probá con otra palabra o dejalo en el comentario del pedido.</p>';
+ if(q){
+  const ws=q.split(/\s+/);
+  const list=ALL.filter(p=>{const t=(C[p.ci].n+' '+p.g+' '+p.n+' '+(p.dm||'')+' '+p.m.join(' ')).toLowerCase();return ws.every(w=>t.includes(w))});
+  $('#prods').innerHTML=list.length?list.map(p=>prodHTML(p,1)).join(''):'<p class="empty">No encontramos ese producto. Probá con otra palabra o dejalo en el comentario del pedido.</p>';
+  return}
+ const c=C[cat];
+ $('#prods').innerHTML=`<h2 style="margin-bottom:6px">${esc(c.n)}</h2>${c.d?`<p class="cdesc">${esc(c.d)}</p>`:''}<span class="unitbadge">Se cotiza ${UL[c.u]}</span>`+
+  c.g.map(g=>(g.n?`<div class="sub">${esc(g.n)}</div>`:'')+g.p.map(p=>prodHTML(p)).join('')).join('');
 }
-$('#tree').addEventListener('click',e=>{const b=e.target.closest('button');if(b){fam=b.dataset.f;$('#q').value='';drawCat()}});
+$('#tree').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=+b.dataset.c;$('#q').value='';drawCat();$('#prods').scrollIntoView({block:'start'})}});
 $('#q').addEventListener('input',drawCat);
 $('#prods').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;
- setSel(b.dataset.f,+b.dataset.p,+b.dataset.m);location.hash='presupuesto';setTimeout(()=>$('#nQty').focus(),50)});
+ setSel(+b.dataset.p,+b.dataset.m);location.hash='presupuesto';setTimeout(()=>$('#nQty').focus(),50)});
+$('#eqn').textContent=DATA.EQN;
+$('#eqg').innerHTML=DATA.EQ.map(t=>`<div><h3>${esc(t.t)}</h3><table><thead><tr>${t.h.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.r.map(r=>`<tr>${r.map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`).join('');
 
 /* armado del pedido */
-const sFam=$('#sFam'),sProd=$('#sProd'),sMed=$('#sMed'),sLar=$('#sLar');
-const opt=(arr,lab)=>arr.map((x,i)=>`<option value="${i}">${esc(lab?lab(x):x)}</option>`).join('');
-sFam.innerHTML=opt(C,f=>f.n);
-const cur=()=>{const f=C[+sFam.value],p=f.p[+sProd.value];return{f,p}};
-function fillProd(){sProd.innerHTML=opt(C[+sFam.value].p,p=>p.n);fillMed()}
-function fillMed(){const{p}=cur();sMed.innerHTML=opt(p.m);
- $('#wLar').hidden=!p.l;sLar.innerHTML=p.l?opt(p.l):'';unitTxt()}
-function unitTxt(){const{p}=cur();
- $('#lQty').textContent=p.u==='pie'?'Cantidad de piezas':'Cantidad ('+(p.u==='m²'?'m²':p.u+'s')+')';
- let t=p.u==='pie'?'Se cotiza por pie. Poné cuántas piezas necesitás y calculamos los pies.':'Se pide por '+p.u+(p.x?', de '+p.x:'')+'.';
- const n=+$('#nQty').value;if(p.u==='pie'&&n>0)t+=' Son unos '+pies(p.m[+sMed.value],p.l[+sLar.value],n)+' pies.';
+const sFam=$('#sFam'),sProd=$('#sProd'),sMed=$('#sMed');
+sFam.innerHTML=C.map((c,i)=>`<option value="${i}">${esc(c.n)}</option>`).join('');
+const cur=()=>ALL[+sProd.value];
+function fillProd(){const c=C[+sFam.value];
+ sProd.innerHTML=c.g.map(g=>{const o=g.p.map(p=>`<option value="${p.i}">${esc(p.n)}${p.ped?' (a pedido)':''}</option>`).join('');return g.n?`<optgroup label="${esc(g.n)}">${o}</optgroup>`:o}).join('');fillMed()}
+function fillMed(){const p=cur();sMed.innerHTML=p.m.map((m,i)=>`<option value="${i}">${esc(m)}</option>`).join('');
+ const u=C[p.ci].u;$('#lMed').textContent=u==='pie'||(u==='m2'&&!p.nm)?'Largo':'Medida';$('#wU').hidden=u!=='m2';unitTxt()}
+function unitTxt(){const p=cur(),c=C[p.ci],n=+$('#nQty').value;let t='';
+ if(c.u==='pie'){$('#lQty').textContent='Cantidad de piezas';t='Se cotiza por pie. Poné cuántas piezas necesitás.';
+  const k=p.k[+sMed.value];if(k&&n>0)t+=' Son unos '+fmt(k*n)+' pies.'}
+ else if(c.u==='m2'){$('#lQty').textContent='Cantidad';t='Se cotiza por m². Podés pedirlo en m² o en cantidad de tablas.'}
+ else{$('#lQty').textContent=p.x?'Cantidad de placas':'Cantidad (unidades)';t='Se pide por unidad'+(p.x?', placa de '+p.x:'')+'.'}
+ if(p.ped)t+=' Este producto es a pedido.';
+ if(p.nm)t+=' Contanos la medida en el comentario.';
  $('#unit').textContent=t}
-function pies(m,l,n){const [a,b]=m.match(/\d+/g).map(Number);const lm=parseFloat(l.replace(',','.'));return Math.round(a*b*(lm*3.2808)/12*n)}
-function setSel(fid,pi,mi){sFam.value=C.findIndex(f=>f.id===fid);fillProd();sProd.value=pi;fillMed();sMed.value=mi;unitTxt()}
-sFam.onchange=fillProd;sProd.onchange=fillMed;sMed.onchange=unitTxt;sLar.onchange=unitTxt;$('#nQty').oninput=unitTxt;
+function setSel(pi,mi){const p=ALL[pi];sFam.value=p.ci;fillProd();sProd.value=pi;fillMed();sMed.value=mi;unitTxt()}
+sFam.onchange=fillProd;sProd.onchange=fillMed;sMed.onchange=unitTxt;$('#nQty').oninput=unitTxt;
 fillProd();
 
 let lines=[];
-try{lines=JSON.parse(localStorage.getItem('cagnoli-pedido')||'[]')}catch(e){lines=[]}
-const save=()=>{try{localStorage.setItem('cagnoli-pedido',JSON.stringify(lines))}catch(e){}};
-function drawLines(){$('#lines').innerHTML=lines.length?lines.map((l,i)=>`<li><div>${esc(l.p)}<span>${esc(l.m)}${l.l?' · '+esc(l.l):''}${l.x?' · '+esc(l.x):''}</span></div><div class="qty">${esc(l.q)} ${esc(l.u)}</div><button type="button" class="x" data-i="${i}" aria-label="Quitar ${esc(l.p)}">×</button></li>`).join(''):'<li class="empty" style="display:block">Todavía no agregaste productos.</li>'}
+try{lines=JSON.parse(localStorage.getItem('cagnoli-pedido-v2')||'[]')}catch(e){lines=[]}
+const save=()=>{try{localStorage.setItem('cagnoli-pedido-v2',JSON.stringify(lines))}catch(e){}};
+function drawLines(){$('#lines').innerHTML=lines.length?lines.map((l,i)=>`<li><div>${esc(l.p)}<span>${esc(l.m)}${l.e?' · '+esc(l.e):''}</span></div><div class="qty">${esc(l.q)} ${esc(l.u)}</div><button type="button" class="x" data-i="${i}" aria-label="Quitar ${esc(l.p)}">×</button></li>`).join(''):'<li class="empty" style="display:block">Todavía no agregaste productos.</li>'}
 $('#lines').addEventListener('click',e=>{const b=e.target.closest('.x');if(b){lines.splice(+b.dataset.i,1);save();drawLines()}});
-$('#add').onclick=()=>{const{f,p}=cur();const n=parseInt($('#nQty').value,10);
+$('#add').onclick=()=>{const p=cur(),c=C[p.ci];const n=parseInt($('#nQty').value,10);
  if(!(n>0)){$('#addErr').textContent='Poné una cantidad mayor a cero.';$('#nQty').focus();return}
  $('#addErr').textContent='';
- const l=p.l?p.l[+sLar.value]:'';
- lines.push({f:f.n,p:p.n,m:p.m[+sMed.value],l,x:p.x||'',q:n,u:p.u==='pie'?(n===1?'pieza':'piezas'):(p.u==='m²'?'m²':(n===1?p.u:p.u+'s'))});
+ let u,e='';const m=p.m[+sMed.value];
+ if(c.u==='pie'){u=n===1?'pieza':'piezas';const k=p.k[+sMed.value];if(k)e='unos '+fmt(k*n)+' pies'}
+ else if(c.u==='m2'){u=$('#sU').value==='m²'?'m²':(n===1?'tabla':'tablas')}
+ else u=p.x?(n===1?'placa':'placas'):(n===1?'unidad':'unidades');
+ lines.push({p:p.n+(hasDm(p)?' '+p.dm+'"':''),m,q:n,u,e});
  save();drawLines();$('#nQty').value='';unitTxt()};
 drawLines();
 $('#cEnt').onchange=()=>{$('#wDir').hidden=$('#cEnt').value!=='Entrega a domicilio u obra'};
@@ -458,13 +467,13 @@ $('#form').addEventListener('submit',e=>{e.preventDefault();
  const miss=[];if(!lines.length)miss.push('al menos un producto');if(!nom)miss.push('tu nombre');if(!tel)miss.push('un teléfono');if(!tipo)miss.push('a qué te dedicás');
  if(miss.length){$('#sendErr').textContent='Falta '+miss.join(', ')+'.';return}
  $('#sendErr').textContent='';
- const it=lines.map(l=>'- '+l.q+' '+l.u+' de '+l.p+', '+l.m+(l.l?', '+l.l:''));
+ const it=lines.map(l=>'- '+l.q+' '+l.u+' de '+l.p+', '+l.m+(l.e?' ('+l.e+')':''));
  const t=['Hola, quiero pedir un presupuesto:',...it,'',
   'Nombre: '+nom,'Teléfono: '+tel,'Soy: '+tipo,
   v('#cEmp')?'Empresa: '+v('#cEmp'):'',v('#cMail')?'Correo: '+v('#cMail'):'',
   'Entrega: '+$('#cEnt').value+(v('#cDir')?', '+v('#cDir'):''),
-  v('#com')?'Comentario: '+v('#com'):''].filter((x,i,a)=>x!==''||a[i-1]!=='').join('\n').replace(/\n+$/,'');
- $('#done').innerHTML=`<div class="ok" role="status"><h2>Tu pedido está listo, ${esc(nom.split(' ')[0])}</h2><p>Tocá el botón para mandarlo por WhatsApp. Te respondemos en menos de 24 horas.</p><ul>${it.map(x=>`<li>${esc(x.slice(2))}</li>`).join('')}</ul><a class="btn p" href="${wa(t)}" target="_blank" rel="noopener">Mandar por WhatsApp</a><p class="note" style="color:#cdbba8;margin-top:12px">Si no se abre WhatsApp, escribinos al 0223 15-689-0645.</p></div>`;
+  v('#com')?'Comentario: '+v('#com'):''].filter(x=>x!==null).filter((x,i,a)=>!(x===''&&a[i-1]==='')).join('\n').replace(/\n+$/,'');
+ $('#done').innerHTML=`<div class="ok" role="status"><h2>Tu pedido está listo, ${esc(nom.split(' ')[0])}</h2><p>Tocá el botón para mandarlo por WhatsApp. Te respondemos en menos de 24 horas.</p><ul>${it.map(x=>`<li>${esc(x.slice(2))}</li>`).join('')}</ul><a class="btn p" href="${wa(t)}" target="_blank" rel="noopener">Mandar por WhatsApp</a><p class="note" style="color:#c3ccbf;margin-top:12px">Si no se abre WhatsApp, escribinos al 0223 15-689-0645.</p></div>`;
  $('#done').scrollIntoView({block:'start'})});
 
 $('#cform').addEventListener('submit',e=>{e.preventDefault();
