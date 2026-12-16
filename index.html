@@ -292,7 +292,7 @@ footer img{height:72px;width:auto;display:block}
    <p class="lead">Atendemos a carpinteros, constructores, empresas, profesionales y particulares. Todos piden igual: con un pedido claro, para que el presupuesto salga rápido y sin errores.</p>
    <div class="time">
     <div><b>Paso 1</b><p><strong>Armás el pedido.</strong> Elegís cada producto con su medida y ponés la cantidad. Si no sabés qué te conviene, dejalo en el comentario y te asesoramos.</p></div>
-    <div><b>Paso 2</b><p><strong>Lo recibimos y lo cargamos.</strong> Como llega ordenado, lo pasamos directo a nuestro sistema.</p></div>
+    <div><b>Paso 2</b><p><strong>Lo recibimos, lo estudiamos y te lo pasamos.</strong></p></div>
     <div><b>Paso 3</b><p><strong>Te mandamos el presupuesto</strong> en menos de 24 horas.</p></div>
     <div><b>Paso 4</b><p><strong>Confirmás y coordinamos</strong> el retiro o la entrega.</p></div>
    </div>
@@ -302,7 +302,7 @@ footer img{height:72px;width:auto;display:block}
   <div class="wrap two">
    <div>
     <h2>Entregas</h2>
-    <p>Entregamos en Mar del Plata. El día y el costo de envío te los confirmamos con el presupuesto.</p>
+    <p>No contamos con flete propio, pero podemos gestionarte el envío. El costo del envío te lo confirmamos junto con el presupuesto.</p>
     <h2 style="margin-top:28px">Retiro en el local</h2>
     <p>Av. Juan B. Justo 4939, Mar del Plata.</p>
     <p><strong>Horario:</strong> lunes a viernes de 8 a 16 y sábados de 8 a 12.<br><strong>Carga de mercadería:</strong> de lunes a viernes, hasta las 15:30.</p>
@@ -623,15 +623,15 @@ $('#cform').addEventListener('submit',e=>{e.preventDefault();
 const RESENAS=[];
 $('#rcards').innerHTML=RESENAS.map(([n,e,t])=>`<div class="rcard"><div class="stars" aria-label="${e} de 5 estrellas">${'★'.repeat(e)}</div><p>${esc(t)}</p><small>${esc(n)} · en Google</small></div>`).join('');
 const FAQ=[
- ['¿Por qué no hay precios en la web?','Los precios de la madera cambian seguido y dependen de la cantidad que llevás. Por eso preferimos pasarte un presupuesto actualizado: armás el pedido en la web, nos llega por WhatsApp y te respondemos en menos de 24 horas.'],
+ ['¿Por qué no hay precios en la web?','Preferimos pasarte un presupuesto actualizado: armás el pedido en la web, nos llega por WhatsApp y te respondemos en menos de 24 horas.'],
  ['¿Tengo que registrarme para pedir un presupuesto?','No. Alcanza con tu nombre, un teléfono y a qué te dedicás. Más adelante vas a poder crear una cuenta para guardar tus datos y repetir pedidos.'],
- ['¿Hacen envíos?','Sí, entregamos en Mar del Plata. El día y el costo del envío te los confirmamos junto con el presupuesto.'],
+ ['¿Hacen envíos?','No contamos con flete propio, pero podemos gestionarte el envío. El costo del envío te lo confirmamos junto con el presupuesto.'],
  ['¿Puedo retirar en el local?','Sí. Estamos en Av. Juan B. Justo 4939, Mar del Plata. Atendemos de lunes a viernes de 8 a 16 y los sábados de 8 a 12. De lunes a viernes, la carga de mercadería es hasta las 15:30.'],
  ['¿Qué es el pie y cómo se calcula?','Es la unidad con la que se cotiza la madera: una pieza de 1 pulgada de espesor, 12 pulgadas de ancho y 1 pie de largo. La cuenta es espesor × ancho (en pulgadas) × largo (en pies) ÷ 12. Por ejemplo, un tirante de 2×4 de 3,05 m (10 pies) tiene 2 × 4 × 10 ÷ 12 = 6,7 pies. En el formulario solo ponés cuántas piezas querés: los pies los calcula la página.'],
  ['¿Las medidas en pulgadas son exactas?','Son medidas nominales, las que se usan en el rubro para nombrar la pieza. La madera cepillada mide un poco menos que la medida nominal. En Productos, al final, tenés una tabla de equivalencias entre metros, pies y pulgadas.'],
  ['¿Cómo sé cuántas placas o cuántos metros necesito?','En Pedir presupuesto, cuando elegís una placa, un machimbre o un piso, aparece una calculadora: ponés el largo y el ancho de la superficie y te dice cuánto pedir, con un 10 % extra por cortes. Igual, si nos contás qué vas a hacer en el comentario, te asesoramos.'],
  ['¿Qué diferencia hay entre pino bruto, cepillado e impregnado?','El bruto viene como sale del aserradero, sin cepillar: sirve para obra, encofrados y estructuras que no quedan a la vista. El cepillado tiene las caras lisas y medidas más parejas, para estructuras a la vista y carpintería. El impregnado está tratado para resistir la humedad y los insectos, y es el indicado para exterior.'],
- ['¿Me conviene fenólico u OSB?','Depende del uso. El fenólico aguanta mejor la humedad y se usa para encofrados, muebles y revestimientos. El OSB se usa mucho en construcción en seco, techos, entrepisos y cerramientos. Contanos qué vas a hacer y te recomendamos lo justo, aunque sea lo más barato.'],
+ ['¿Me conviene fenólico u OSB?','Depende del uso. El fenólico aguanta mejor la humedad y se usa para encofrados, muebles y revestimientos. El OSB se usa mucho en construcción en seco, techos, entrepisos y cerramientos. Contanos qué vas a hacer y te recomendamos lo que más te convenga.'],
  ['¿Trabajan productos que no están en la lista?','Algunos productos, como los tableros finger de laurel y de rabo, se consiguen a pedido. Si buscás algo que no ves, dejalo en el comentario del pedido y te decimos si lo podemos conseguir.']
 ];
 $('#faq').innerHTML=FAQ.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
