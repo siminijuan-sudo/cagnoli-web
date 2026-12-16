@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.cagnolimaderas.com.ar/sitemap.xml
