@@ -381,7 +381,7 @@ footer img{height:72px;width:auto;display:block}
      <div class="f" id="wDir" hidden><label for="cDir">Dirección de entrega</label><input id="cDir" autocomplete="street-address"></div>
      <p class="err" id="sendErr"></p>
      <button class="btn p" type="submit" style="width:100%">Armar pedido para WhatsApp</button>
-     <p class="note" style="margin-top:10px">Te abrimos WhatsApp con el pedido escrito. Solo tenés que tocar enviar.</p>
+     <p class="note" style="margin-top:10px">Te abrimos WhatsApp con el pedido escrito. Solo tenés que tocar enviar. <a href="./privacidad/">Cómo usamos tus datos</a>.</p>
     </div>
    </div>
    </form>
@@ -457,8 +457,9 @@ footer img{height:72px;width:auto;display:block}
  <div class="wrap">
   <img src="img/logo-crema.png" alt="Cagnoli Maderas" width="300" height="293">
   <div>Av. Juan B. Justo 4939, Mar del Plata<br>Lunes a viernes de 8 a 16 (carga hasta las 15:30) · sábados de 8 a 12</div>
-  <div><strong style="color:#f8f3e7">Tu aliado en la madera</strong><br><a href="#preguntas" style="color:#f8f3e7">Preguntas frecuentes</a> · <a href="#contacto" style="color:#f8f3e7">Contacto</a> · <a href="https://www.google.com/maps/place/?q=place_id:ChIJkx4oD87ehJURu0LEKCAskmI" target="_blank" rel="noopener" style="color:#f8f3e7">Opiniones en Google</a> · <a href="https://www.instagram.com/cagnolimaderas/" target="_blank" rel="noopener" style="color:#f8f3e7">Instagram</a></div>
+  <div><strong style="color:#f8f3e7">Tu aliado en la madera</strong><br><a href="#preguntas" style="color:#f8f3e7">Preguntas frecuentes</a> · <a href="#contacto" style="color:#f8f3e7">Contacto</a> · <a href="https://www.google.com/maps/place/?q=place_id:ChIJkx4oD87ehJURu0LEKCAskmI" target="_blank" rel="noopener" style="color:#f8f3e7">Opiniones en Google</a> · <a href="https://www.instagram.com/cagnolimaderas/" target="_blank" rel="noopener" style="color:#f8f3e7">Instagram</a><br><a href="./privacidad/" style="color:#f8f3e7">Política de privacidad</a></div>
  </div>
+ <div class="wrap" style="display:block;margin-top:18px;font-size:13px;line-height:1.9"><strong style="color:#f8f3e7">Productos:</strong> <a href="./puntales-y-vigas/" style="color:#cdd6c9">Puntales y vigas</a> · <a href="./fenolicos/" style="color:#cdd6c9">Fenólicos</a> · <a href="./osb/" style="color:#cdd6c9">OSB</a> · <a href="./tableros-finger/" style="color:#cdd6c9">Tableros finger</a> · <a href="./molduras/" style="color:#cdd6c9">Molduras y carpintería</a> · <a href="./pino-bruto/" style="color:#cdd6c9">Pino bruto</a> · <a href="./pino-cepillado/" style="color:#cdd6c9">Pino cepillado</a> · <a href="./tiranteria/" style="color:#cdd6c9">Tirantería</a> · <a href="./machimbre/" style="color:#cdd6c9">Machimbre</a> · <a href="./pisos-y-deck/" style="color:#cdd6c9">Piso y deck</a> · <a href="./saligna/" style="color:#cdd6c9">Saligna</a> · <a href="./aislantes/" style="color:#cdd6c9">Aislantes</a> · <a href="./colas-y-adhesivos/" style="color:#cdd6c9">Colas y adhesivos</a></div>
 </footer>
 <a class="wa" id="wa" href="https://wa.me/5492236890645?text=Hola%2C%20quer%C3%ADa%20hacer%20una%20consulta" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3.6 29l6.4-1.6c2 1.1 4.3 1.6 6 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.5c-1.9 0-3.9-.5-5.5-1.5l-.4-.2-3.8 1 1-3.7-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.8C5.3 10 10.1 5.3 16 5.3s10.7 4.7 10.7 10.6S21.9 26.5 16 26.5zm5.9-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span>WhatsApp</span></a>
 
@@ -469,6 +470,7 @@ const C=DATA.C;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const UL={u:'por unidad',pie:'por pie',m2:'por m²'};
+const SLUG={"con": "puntales-y-vigas", "fen": "fenolicos", "osb": "osb", "fin": "tableros-finger", "mol": "molduras", "pbr": "pino-bruto", "pce": "pino-cepillado", "tir": "tiranteria", "mac": "machimbre", "pis": "pisos-y-deck", "sal": "saligna", "ais": "aislantes", "col": "colas-y-adhesivos"};
 const plates='<rect x="4" y="22" width="48" height="5" rx="1" fill="#c98a3a"/><rect x="8" y="16" width="44" height="5" rx="1" fill="#a86c2a"/><rect x="2" y="28" width="50" height="5" rx="1" fill="#e6a93c"/>';
 const ends='<g fill="#e6a93c" stroke="#8a5a20"><rect x="5" y="20" width="14" height="14" rx="2"/><rect x="21" y="20" width="14" height="14" rx="2"/><rect x="37" y="20" width="14" height="14" rx="2"/><rect x="13" y="5" width="14" height="14" rx="2"/><rect x="29" y="5" width="14" height="14" rx="2"/></g>';
 const boards='<g fill="#d99a3c" stroke="#8a5a20"><path d="M4 8h44v7H4z"/><path d="M8 17h44v7H8z"/><path d="M4 26h44v7H4z"/></g>';
@@ -526,7 +528,7 @@ function drawCat(){
   $('#prods').innerHTML=list.length?list.map(p=>prodHTML(p,1)).join(''):'<p class="empty">No encontramos ese producto. Probá con otra palabra o dejalo en el comentario del pedido.</p>';
   return}
  const c=C[cat];
- $('#prods').innerHTML=`<h2 style="margin-bottom:6px">${esc(c.n)}</h2>${c.d?`<p class="cdesc">${esc(c.d)}</p>`:''}<span class="unitbadge">Se cotiza ${UL[c.u]}</span>`+
+ $('#prods').innerHTML=`<h2 style="margin-bottom:6px">${esc(c.n)}</h2><p style="margin:0 0 10px"><a href="./${SLUG[c.id]}/">Ver la página de ${esc(c.n)} →</a></p>${c.d?`<p class="cdesc">${esc(c.d)}</p>`:''}<span class="unitbadge">Se cotiza ${UL[c.u]}</span>`+
   c.g.map(g=>(g.n?`<div class="sub">${esc(g.n)}</div>`:'')+g.p.map(p=>prodHTML(p)).join('')).join('');
 }
 $('#tree').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=+b.dataset.c;$('#q').value='';drawCat();$('#prods').scrollIntoView({block:'start'})}});
@@ -570,6 +572,7 @@ cLa.oninput=calcRun;cAn.oninput=calcRun;$('#sU').onchange=calcRun;
 function setSel(pi,mi){const p=ALL[pi];sFam.value=p.ci;fillProd();sProd.value=pi;fillMed();sMed.value=mi;unitTxt()}
 sFam.onchange=fillProd;sProd.onchange=fillMed;sMed.onchange=()=>{unitTxt();calcShow()};$('#nQty').oninput=unitTxt;
 fillProd();
+{const qa=new URLSearchParams(location.search).get('add');if(qa){const [pi,mi]=qa.split('-').map(Number);if(ALL[pi]){setSel(pi,Math.min(mi||0,ALL[pi].m.length-1))}history.replaceState(null,'',location.pathname+'#presupuesto')}}
 
 let lines=[];
 try{lines=JSON.parse(localStorage.getItem('cagnoli-pedido-v2')||'[]')}catch(e){lines=[]}
