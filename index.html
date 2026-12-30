@@ -640,7 +640,7 @@ const FAQ=[
 ];
 $('#faq').innerHTML=FAQ.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
 /* contador de visitas (Cloudflare Web Analytics): pegar el token entre las comillas */
-const CF_TOKEN='';
+const CF_TOKEN='2b98b8a5d68e47348137f3154609b903';
 if(CF_TOKEN&&/cagnolimaderas\.com\.ar$/.test(location.hostname)){const t=document.createElement('script');t.defer=true;t.src='https://static.cloudflareinsights.com/beacon.min.js';t.setAttribute('data-cf-beacon',JSON.stringify({token:CF_TOKEN}));document.head.appendChild(t)}
 $('#test').hidden=/cagnolimaderas|github\.io/.test(location.hostname);
 drawCat();route();
